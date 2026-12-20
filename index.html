@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ברכות לשימי וחיה</title>
+<meta name="claude:search" content="דף נחיתה חגיגי לחתונה של שימי וחיה שיינברגר. קיר של סרטוני ברכה מזמרים ואנשי ציבור, הוראות לחברים איך להצטרף ולהעלות ברכה. עיצוב צבעוני ורועש בעברית. נקרא גם דף ברכות לחתן, קיר ברכות, חתונה.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Heebo:wght@400;600;800&display=swap">
+<style>
+/* Layout concept: loud poster energy. Cobalt hero with stacked giant names, a yellow ticker, then a wall of tilted video cards with hard shadows. */
+:root {
+  --cobalt: #2438ff;
+  --chickpea: #ffd23f;
+  --tomato: #ff4b2b;
+  --ink: #0c0f2e;
+  --paper: #f4f2ff;
+  --pink: #ff8fc2;
+  --display: "Karantina", "Arial Narrow", Impact, sans-serif;
+  --text: "Heebo", system-ui, "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  direction: rtl;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: 17px;
+  line-height: 1.55;
+}
+.in {
+  max-width: 1100px;
+  margin-inline: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+h1, h2, h3, p { margin: 0; }
+h2, h3 { text-wrap: balance; }
+
+/* ---------- hero ---------- */
+.hero {
+  background: var(--cobalt);
+  color: var(--paper);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem);
+  padding-bottom: 3.5rem;
+  overflow: hidden;
+  position: relative;
+}
+.hero .in { position: relative; }
+.kicker {
+  display: inline-block;
+  background: var(--chickpea);
+  color: var(--ink);
+  font-weight: 800;
+  padding: 0.3rem 0.9rem;
+  transform: rotate(-2deg);
+  letter-spacing: 0.02em;
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+}
+h1 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 0.78;
+  font-size: clamp(7rem, 34vw, 17rem);
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  letter-spacing: -0.01em;
+}
+h1 .n2 { color: var(--chickpea); }
+h1 .amp {
+  font-size: 0.42em;
+  color: var(--pink);
+  line-height: 1;
+  transform: rotate(-8deg);
+  margin-block: 0.08em;
+  padding-inline: 0.2em;
+}
+.fam {
+  font-family: var(--display);
+  font-size: clamp(2rem, 8vw, 3.2rem);
+  letter-spacing: 0.35em;
+  margin-top: 1.2rem;
+  color: var(--paper);
+  opacity: 0.9;
+}
+.lead {
+  max-width: 34rem;
+  margin-top: 1.4rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.cta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.8rem; }
+.btn {
+  font: inherit;
+  font-weight: 800;
+  font-size: 1.05rem;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 0.8rem 1.4rem;
+  border: 3px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+.btn.y { background: var(--chickpea); }
+.btn:hover, .btn:focus-visible { transform: translate(-2px, -2px) rotate(-1deg); box-shadow: 7px 7px 0 var(--ink); outline: none; }
+.btn:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+.sticker {
+  position: absolute;
+  left: 0;
+  top: 0.4rem;
+  width: clamp(6.5rem, 26vw, 10rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--tomato);
+  color: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-family: var(--display);
+  font-size: clamp(1.9rem, 7.5vw, 3rem);
+  line-height: 0.9;
+  transform: rotate(12deg);
+}
+
+/* ---------- ticker ---------- */
+.ticker {
+  background: var(--chickpea);
+  border-block: 3px solid var(--ink);
+  overflow: hidden;
+  white-space: nowrap;
+}
+.ticker-row {
+  display: flex;
+  width: max-content;
+  animation: slide 38s linear infinite;
+}
+.ticker-row span {
+  font-family: var(--display);
+  font-size: 2rem;
+  padding: 0.35rem 1.4rem;
+  line-height: 1.1;
+}
+.ticker-row span:nth-child(even) { color: var(--tomato); }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(50%); } }
+
+/* ---------- wall ---------- */
+.wall { padding-block: 3.5rem; }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem 1.2rem; }
+h2 {
+  font-family: var(--display);
+  font-size: clamp(3rem, 12vw, 5.5rem);
+  line-height: 0.9;
+  font-weight: 700;
+}
+.count {
+  background: var(--ink);
+  color: var(--chickpea);
+  font-weight: 800;
+  padding: 0.2rem 0.8rem;
+  transform: rotate(2deg);
+}
+.sub { margin-top: 0.8rem; max-width: 36rem; font-weight: 600; }
+.grid {
+  margin-top: 2rem;
+  display: grid;
+  gap: 1.6rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr));
+}
+.card {
+  background: #fff;
+  border: 3px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.card:nth-child(3n+1) { transform: rotate(-1.4deg); }
+.card:nth-child(3n+2) { transform: rotate(1.1deg); }
+.card:nth-child(3n) { transform: rotate(-0.5deg); }
+.media {
+  aspect-ratio: 9 / 14;
+  max-width: 100%;
+  background: var(--ink);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.media video { width: 100%; height: 100%; object-fit: cover; background: var(--ink); }
+.media.soon {
+  background: repeating-linear-gradient(-45deg, var(--chickpea) 0 14px, #fff1b8 14px 28px);
+  color: var(--ink);
+  text-align: center;
+  padding: 1rem;
+}
+.media.soon b { font-family: var(--display); font-size: 2.6rem; line-height: 0.95; display: block; }
+.media.soon small { font-weight: 800; display: block; margin-top: 0.5rem; }
+.who { padding: 0.8rem 1rem 1rem; border-top: 3px solid var(--ink); }
+.who h3 { font-family: var(--display); font-size: 2rem; line-height: 1; }
+.who .role { font-weight: 800; color: var(--cobalt); font-size: 0.95rem; }
+.who .note { margin-top: 0.4rem; font-size: 0.95rem; }
+.slot {
+  min-height: 12rem;
+  border: 3px dashed var(--ink);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1.2rem;
+  font-family: var(--display);
+  font-size: 2.2rem;
+  line-height: 0.95;
+  color: var(--ink);
+  background: transparent;
+  text-decoration: none;
+}
+.slot span { display: block; font-family: var(--text); font-size: 0.95rem; font-weight: 800; margin-top: 0.5rem; color: var(--cobalt); }
+.slot:hover, .slot:focus-visible { background: var(--pink); outline: none; }
+
+/* ---------- how ---------- */
+.how { background: var(--ink); color: var(--paper); padding-block: 3.5rem; }
+.how h2 { color: var(--chickpea); }
+.steps { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); counter-reset: s; }
+.steps li {
+  counter-increment: s;
+  border: 3px solid var(--paper);
+  padding: 1.1rem 1.2rem 1.3rem;
+  min-width: 0;
+}
+.steps li::before {
+  content: counter(s);
+  display: block;
+  font-family: var(--display);
+  font-size: 3.4rem;
+  line-height: 0.9;
+  color: var(--tomato);
+}
+.steps b { font-size: 1.15rem; display: block; }
+.script {
+  margin-top: 2.2rem;
+  background: var(--paper);
+  color: var(--ink);
+  border: 3px solid var(--chickpea);
+  padding: 1.1rem 1.3rem;
+  max-width: 40rem;
+}
+.script strong { color: var(--tomato); }
+.script p { font-weight: 600; margin-top: 0.4rem; }
+.script .btn { margin-top: 1rem; font-size: 0.95rem; padding: 0.55rem 1rem; box-shadow: 4px 4px 0 var(--ink); }
+.who-list { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.who-list span { border: 2px solid var(--pink); color: var(--pink); padding: 0.15rem 0.8rem; font-weight: 800; }
+
+/* ---------- footer ---------- */
+footer { background: var(--tomato); color: var(--paper); padding-block: 2.2rem calc(2.2rem); text-align: center; border-top: 3px solid var(--ink); }
+footer p:first-child { font-family: var(--display); font-size: clamp(2.2rem, 9vw, 3.6rem); line-height: 1; }
+footer p:last-child { font-weight: 800; margin-top: 0.4rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-row { animation: none; }
+  .btn { transition: none; }
+}
+</style>
+
+<div lang="he" dir="rtl">
+  <header class="hero">
+    <div class="in">
+      <div class="sticker">מתחתנים!</div>
+      <p class="kicker">חבורת הטשיקאווערס מציגה</p>
+      <h1><span class="n1">שימי</span><span class="amp">&amp;</span><span class="n2">חיה</span></h1>
+      <p class="fam">שיינברגר</p>
+      <p class="lead">החתן מקבל ברכות מזמרים, אנשי עשייה ואנשי ציבור. כל הסרטונים מתכנסים כאן, על קיר אחד גדול.</p>
+      <div class="cta">
+        <a class="btn y" href="#how">רוצים להצטרף? ככה עושים</a>
+        <a class="btn" href="#wall">לקיר הברכות</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-row" id="ticker"></div></div>
+
+  <main>
+    <section class="wall" id="wall">
+      <div class="in">
+        <div class="head">
+          <h2>קיר הברכות</h2>
+          <span class="count" id="count"></span>
+        </div>
+        <p class="sub">כל ברכה שמגיעה עולה לכאן. הקיר גדל עם כל סרטון חדש, תחזרו לבדוק.</p>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <div class="in">
+        <h2>איך מעלים ברכה?</h2>
+        <ol class="steps">
+          <li><b>מגייסים איש ציבור</b>זמר, רב, ספורטאי, איש עסקים, כל מי שהחתן מכיר או שווה לו להכיר.</li>
+          <li><b>מצלמים 15 עד 30 שניות</b>מסך מלא בטלפון, מחזיקים אותו לאורך, שומעים טוב. מתחילים בשם של החתן.</li>
+          <li><b>שולחים לקבוצה</b>הסרטון, השם של מי שמברך ומה התפקיד שלו. אנחנו מעלים אותו לקיר.</li>
+        </ol>
+        <div class="script">
+          <strong>נוסח לדוגמה:</strong>
+          <p id="script-text">היי שימי, כאן ____. שמעתי שאתה מתחתן עם חיה, ואני רוצה לאחל לכם מזל טוב ובנין עדי עד!</p>
+          <button class="btn y" type="button" id="copy">העתק נוסח</button>
+        </div>
+        <div class="who-list" aria-label="למי כדאי לפנות">
+          <span>זמרים</span><span>אנשי עשייה</span><span>אנשי ציבור</span><span>ספורטאים</span><span>רבנים</span><span>יוצרי תוכן</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="in">
+      <p>מזל טוב שימי וחיה!</p>
+      <p>באהבה, חבורת הטשיקאווערס</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* Each greeting: name, role, optional note, optional video asset id. A greeting without a video shows as "on its way". */
+var GREETINGS = [
+  { name: "פישי רחצ'פר", role: "זמר בינלאומי", note: "", video: "fishy.mp4" }
+];
+var OPEN_SLOTS = 3;
+
+(function () {
+  var words = ["מזל טוב", "שימי וחיה", "בנין עדי עד", "חבורת הטשיקאווערס", "מתחתנים", "ברכות מכל הלב"];
+  var ticker = document.getElementById("ticker");
+  for (var copy = 0; copy < 2; copy++) {
+    for (var r = 0; r < 3; r++) {
+      words.forEach(function (w) {
+        var s = document.createElement("span");
+        s.textContent = w + " \u2605";
+        ticker.appendChild(s);
+      });
+    }
+  }
+
+  var grid = document.getElementById("grid");
+  var live = GREETINGS.filter(function (g) { return g.video; }).length;
+  document.getElementById("count").textContent = live === 0 ? "הראשונות בדרך" : live + " ברכות כבר כאן";
+
+  GREETINGS.forEach(function (g) {
+    var card = document.createElement("article");
+    card.className = "card";
+    var media = document.createElement("div");
+    media.className = "media";
+    if (g.video) {
+      var v = document.createElement("video");
+      v.controls = true;
+      v.preload = "metadata";
+      v.setAttribute("playsinline", "");
+      v.src = g.video;
+      media.appendChild(v);
+    } else {
+      media.className = "media soon";
+      var box = document.createElement("div");
+      var b = document.createElement("b");
+      b.textContent = "הסרטון בדרך";
+      var sm = document.createElement("small");
+      sm.textContent = "עולה בקרוב";
+      box.appendChild(b);
+      box.appendChild(sm);
+      media.appendChild(box);
+    }
+    var who = document.createElement("div");
+    who.className = "who";
+    var h = document.createElement("h3");
+    h.textContent = g.name;
+    var role = document.createElement("p");
+    role.className = "role";
+    role.textContent = g.role;
+    who.appendChild(h);
+    who.appendChild(role);
+    if (g.note) {
+      var n = document.createElement("p");
+      n.className = "note";
+      n.textContent = g.note;
+      who.appendChild(n);
+    }
+    card.appendChild(media);
+    card.appendChild(who);
+    grid.appendChild(card);
+  });
+
+  for (var i = 0; i < OPEN_SLOTS; i++) {
+    var a = document.createElement("a");
+    a.className = "slot";
+    a.href = "#how";
+    a.appendChild(document.createTextNode("המקום שלך"));
+    var sp = document.createElement("span");
+    sp.textContent = "מי יברך אחרון?";
+    a.appendChild(sp);
+    grid.appendChild(a);
+  }
+
+  var copyBtn = document.getElementById("copy");
+  var scriptEl = document.getElementById("script-text");
+  copyBtn.addEventListener("click", function () {
+    var text = scriptEl.textContent;
+    function done() { copyBtn.textContent = "הועתק!"; setTimeout(function () { copyBtn.textContent = "העתק נוסח"; }, 1800); }
+    function fallback() {
+      var range = document.createRange();
+      range.selectNodeContents(scriptEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      copyBtn.textContent = "סימנתי, תעתיקו";
+    }
+    try {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } catch (e) { fallback(); }
+  });
+})();
+</script>
+
+</body>
+</html>
