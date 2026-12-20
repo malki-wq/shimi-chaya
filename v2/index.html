@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ברכות לשימי וחיה</title>
+<meta name="description" content="קיר הברכות של שימי וחיה שיינברגר. סרטוני ברכה מזמרים, רבנים ואנשי ציבור.">
+<meta property="og:title" content="מזל טוב שימי וחיה! קיר הברכות">
+<meta property="og:description" content="סרטוני ברכה לחתן ולכלה. היכנסו לצפות ולהצטרף.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karantina:wght@700&family=Heebo:wght@400;600;800;900&display=swap">
+<style>
+:root {
+  --cobalt: #2438ff;
+  --cobalt-d: #1726c9;
+  --chickpea: #ffd23f;
+  --tomato: #ff4b2b;
+  --ink: #0c0f2e;
+  --paper: #f4f2ff;
+  --pink: #ff8fc2;
+  --display: "Karantina", "Arial Narrow", Impact, sans-serif;
+  --text: "Heebo", system-ui, "Segoe UI", Arial, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; direction: rtl; background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 17px; line-height: 1.55; overflow-x: clip; }
+.in { max-width: 1140px; margin-inline: auto; padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3, p { margin: 0; }
+h2, h3 { text-wrap: balance; }
+button { font: inherit; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+
+/* ---------- hero ---------- */
+.hero {
+  background: var(--cobalt);
+  color: var(--paper);
+  padding-top: calc(env(safe-area-inset-top, 0px) + 2.5rem);
+  padding-bottom: 4rem;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+.rays {
+  position: absolute; z-index: -2;
+  width: 220vmax; height: 220vmax;
+  left: 50%; top: 45%;
+  margin: -110vmax 0 0 -110vmax;
+  background: repeating-conic-gradient(from 0deg, var(--cobalt) 0 7deg, var(--cobalt-d) 7deg 14deg);
+  animation: spin 90s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.stars { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.stars i {
+  position: absolute; width: var(--s); height: var(--s);
+  background: var(--c);
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  animation: twinkle 2.6s ease-in-out infinite;
+  animation-delay: var(--d);
+}
+@keyframes twinkle { 0%, 100% { transform: scale(1) rotate(0); opacity: 1; } 50% { transform: scale(0.55) rotate(30deg); opacity: 0.6; } }
+.hero .in { position: relative; }
+.kicker {
+  display: inline-block; background: var(--chickpea); color: var(--ink); font-weight: 800;
+  padding: 0.3rem 0.9rem; transform: rotate(-2deg); border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+}
+h1 {
+  font-family: var(--display); font-weight: 700; line-height: 0.78;
+  font-size: clamp(7rem, 34vw, 17rem);
+  margin-top: 1.5rem; display: flex; flex-direction: column; align-items: flex-start;
+  text-shadow: 0.04em 0.04em 0 var(--ink);
+}
+h1 span { display: block; animation: pop 0.9s cubic-bezier(.2,1.6,.4,1) both; }
+h1 .n1 { animation-delay: 0.1s; }
+h1 .amp { animation-delay: 0.35s; }
+h1 .n2 { animation-delay: 0.55s; color: var(--chickpea); }
+@keyframes pop { from { transform: scale(0.3) rotate(-8deg); opacity: 0; } }
+h1 .amp { font-size: 0.42em; color: var(--pink); line-height: 1; transform: rotate(-8deg); margin-block: 0.08em; padding-inline: 0.2em; }
+.fam { font-family: var(--display); font-size: clamp(2rem, 8vw, 3.2rem); letter-spacing: 0.35em; margin-top: 1.2rem; text-shadow: 3px 3px 0 var(--ink); }
+.lead { max-width: 34rem; margin-top: 1.4rem; font-size: 1.2rem; font-weight: 600; }
+.cta { display: flex; flex-wrap: wrap; gap: 0.9rem; margin-top: 1.8rem; }
+.btn {
+  font-weight: 800; font-size: 1.05rem; text-decoration: none; cursor: pointer;
+  padding: 0.8rem 1.4rem; border: 3px solid var(--ink); background: var(--paper); color: var(--ink);
+  box-shadow: 5px 5px 0 var(--ink); transition: transform 0.12s, box-shadow 0.12s;
+  display: inline-flex; align-items: center; gap: 0.55rem; min-height: 48px;
+}
+.btn.y { background: var(--chickpea); }
+.btn.r { background: var(--tomato); color: var(--paper); font-size: 1.2rem; animation: nudge 2.4s ease-in-out infinite; }
+@keyframes nudge { 0%, 85%, 100% { transform: none; } 90% { transform: rotate(-3deg) scale(1.04); } 95% { transform: rotate(2deg) scale(1.04); } }
+.btn:hover, .btn:focus-visible { transform: translate(-2px, -2px) rotate(-1deg); box-shadow: 7px 7px 0 var(--ink); outline: none; animation: none; }
+.btn:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+.tri { width: 0; height: 0; border-block: 0.45em solid transparent; border-left: 0.7em solid currentColor; }
+.sticker {
+  position: absolute; left: 0; top: 0.4rem;
+  width: clamp(6.5rem, 26vw, 10rem); aspect-ratio: 1; border-radius: 50%;
+  color: var(--paper); cursor: pointer;
+  display: grid; place-items: center; text-align: center;
+  font-family: var(--display); font-size: clamp(1.9rem, 7.5vw, 3rem); line-height: 0.9;
+  animation: wobble 3s ease-in-out infinite;
+}
+.sticker::before {
+  content: ""; position: absolute; inset: -14%; z-index: -1;
+  background: var(--chickpea);
+  clip-path: polygon(50% 0,57% 14%,71% 4%,72% 20%,88% 15%,82% 30%,98% 33%,87% 45%,100% 55%,85% 62%,93% 77%,77% 78%,78% 95%,63% 87%,55% 100%,46% 87%,32% 97%,30% 80%,13% 85%,18% 69%,2% 62%,14% 50%,0 40%,16% 33%,9% 18%,25% 19%,27% 3%,41% 13%);
+  animation: spin 20s linear infinite;
+}
+.sticker::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 50%; background: var(--tomato); border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); }
+@keyframes wobble { 0%, 100% { transform: rotate(12deg); } 50% { transform: rotate(4deg) scale(1.06); } }
+
+/* ---------- ticker ---------- */
+.ticker { background: var(--chickpea); border-block: 3px solid var(--ink); overflow: hidden; white-space: nowrap; }
+.ticker.alt { background: var(--pink); }
+.ticker-row { display: flex; width: max-content; animation: slide 38s linear infinite; }
+.ticker.alt .ticker-row { animation-direction: reverse; }
+.ticker-row span { font-family: var(--display); font-size: 2rem; padding: 0.35rem 1.4rem; line-height: 1.1; }
+.ticker-row span:nth-child(even) { color: var(--tomato); }
+.ticker.alt .ticker-row span:nth-child(even) { color: var(--cobalt); }
+@keyframes slide { from { transform: translateX(0); } to { transform: translateX(50%); } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="rays" aria-hidden="true"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="in">
+    <div class="sticker">מתחתנים!</div>
+    <p class="kicker">חבורת הטשיקאווערס מציגה</p>
+    <h1><span class="n1">שימי</span><span class="amp">&amp;</span><span class="n2">חיה</span></h1>
+    <p class="fam">שיינברגר</p>
+    <p class="lead">החתן מקבל ברכות מזמרים, אנשי עשייה ואנשי ציבור. כל הסרטונים מתכנסים כאן, על קיר אחד גדול.</p>
+    <div class="cta">
+      <button class="btn r" type="button" id="playall"><span class="tri"></span>צפו בכל הברכות ברצף</button>
+      <a class="btn y" href="#how">רוצים להצטרף? ככה עושים</a>
+    </div>
+  </div>
+</header>
+
+<div class="ticker" aria-hidden="true"><div class="ticker-row" data-ticker></div></div>
+
+<style>
+/* ---------- wall ---------- */
+.wall { padding-block: 4rem; background:
+  radial-gradient(circle at 1px 1px, rgba(12,15,46,0.13) 1.5px, transparent 0) 0 0 / 22px 22px, var(--paper); }
+.head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.2rem; }
+h2 { font-family: var(--display); font-size: clamp(3rem, 12vw, 5.5rem); line-height: 0.9; font-weight: 700; }
+.count {
+  background: var(--ink); color: var(--chickpea); font-weight: 800;
+  padding: 0.3rem 0.9rem; transform: rotate(2deg); display: inline-flex; align-items: baseline; gap: 0.4rem;
+}
+.count b { font-family: var(--display); font-size: 2.4rem; line-height: 0.8; color: var(--paper); }
+.sub { margin-top: 0.8rem; max-width: 36rem; font-weight: 600; }
+.grid { margin-top: 2.4rem; display: grid; gap: 2rem 1.6rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+.card {
+  background: #fff; border: 3px solid var(--ink); box-shadow: 7px 7px 0 var(--ink);
+  display: flex; flex-direction: column; min-width: 0; position: relative;
+  --r: -1.4deg; transform: rotate(var(--r));
+  transition: transform 0.18s, box-shadow 0.18s;
+}
+.card:nth-child(3n+2) { --r: 1.1deg; }
+.card:nth-child(3n) { --r: -0.5deg; }
+.card:hover { transform: rotate(0) translate(-3px, -4px); box-shadow: 11px 11px 0 var(--ink); }
+.card.new::after {
+  content: "חדש!"; position: absolute; top: -14px; left: -12px;
+  background: var(--tomato); color: var(--paper); font-family: var(--display); font-size: 1.6rem; line-height: 1;
+  padding: 0.2rem 0.6rem 0.1rem; border: 3px solid var(--ink); transform: rotate(-10deg); box-shadow: 3px 3px 0 var(--ink);
+}
+.reveal { opacity: 0; transform: translateY(40px) rotate(var(--r, 0deg)); }
+.reveal.on { opacity: 1; transform: rotate(var(--r, 0deg)); transition: opacity 0.6s, transform 0.6s cubic-bezier(.2,1.4,.4,1); }
+.media {
+  aspect-ratio: 9 / 14; background: var(--ink); position: relative; overflow: hidden;
+  border: 0; padding: 0; width: 100%; cursor: pointer; display: block;
+}
+.media video { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+.media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 55%, rgba(12,15,46,0.55)); }
+.play {
+  position: absolute; z-index: 1; left: 50%; top: 50%; width: 76px; height: 76px; margin: -38px 0 0 -38px;
+  border-radius: 50%; background: var(--chickpea); border: 3px solid var(--ink); box-shadow: 4px 4px 0 var(--ink);
+  display: grid; place-items: center; transition: transform 0.15s;
+}
+.play .tri { font-size: 26px; color: var(--ink); transform: translateX(3px); }
+.media:hover .play, .media:focus-visible .play { transform: scale(1.12) rotate(-6deg); background: var(--tomato); }
+.media:focus-visible { outline: 4px solid var(--tomato); outline-offset: -4px; }
+.num { position: absolute; z-index: 1; bottom: 0.5rem; right: 0.7rem; font-family: var(--display); font-size: 2.6rem; color: var(--paper); line-height: 1; text-shadow: 3px 3px 0 var(--ink); }
+.who { padding: 0.8rem 1rem 1rem; border-top: 3px solid var(--ink); }
+.who h3 { font-family: var(--display); font-size: 2rem; line-height: 1; }
+.who .role { font-weight: 800; color: var(--cobalt); font-size: 0.95rem; }
+.who .note { margin-top: 0.4rem; font-size: 0.95rem; }
+.slot {
+  min-height: 12rem; border: 3px dashed var(--ink); display: grid; place-items: center; text-align: center;
+  padding: 1.2rem; font-family: var(--display); font-size: 2.2rem; line-height: 0.95; color: var(--ink);
+  background: rgba(255,255,255,0.5); text-decoration: none;
+}
+@media (max-width: 560px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1rem; }
+  .who { padding: 0.6rem 0.7rem 0.8rem; }
+  .who h3 { font-size: 1.6rem; }
+  .who .role, .who .note { font-size: 0.85rem; }
+  .play { width: 56px; height: 56px; margin: -28px 0 0 -28px; }
+  .play .tri { font-size: 20px; }
+  .num { font-size: 2rem; }
+  .slot { min-height: 9rem; font-size: 1.8rem; }
+}
+.slot span { display: block; font-family: var(--text); font-size: 0.95rem; font-weight: 800; margin-top: 0.5rem; color: var(--cobalt); }
+.slot:hover, .slot:focus-visible { background: var(--pink); outline: none; }
+</style>
+
+<main>
+  <section class="wall" id="wall">
+    <div class="in">
+      <div class="head">
+        <h2>קיר הברכות</h2>
+        <span class="count" id="count"></span>
+      </div>
+      <p class="sub">כל ברכה שמגיעה עולה לכאן. הקיר גדל עם כל סרטון חדש, תחזרו לבדוק.</p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <div class="ticker alt" aria-hidden="true"><div class="ticker-row" data-ticker></div></div>
+
+<style>
+/* ---------- how ---------- */
+.how { background: var(--ink); color: var(--paper); padding-block: 4rem; }
+.how h2 { color: var(--chickpea); }
+.steps { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); counter-reset: s; }
+.steps li { counter-increment: s; border: 3px solid var(--paper); padding: 1.1rem 1.2rem 1.3rem; min-width: 0; box-shadow: 6px 6px 0 var(--cobalt); }
+.steps li::before { content: counter(s); display: block; font-family: var(--display); font-size: 3.4rem; line-height: 0.9; color: var(--tomato); }
+.steps b { font-size: 1.15rem; display: block; }
+.script { margin-top: 2.2rem; background: var(--paper); color: var(--ink); border: 3px solid var(--chickpea); box-shadow: 6px 6px 0 var(--chickpea); padding: 1.1rem 1.3rem; max-width: 40rem; }
+.script strong { color: var(--tomato); }
+.script p { font-weight: 600; margin-top: 0.4rem; }
+.script .btn { margin-top: 1rem; font-size: 0.95rem; padding: 0.55rem 1rem; box-shadow: 4px 4px 0 var(--ink); }
+.who-list { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.who-list span { border: 2px solid var(--pink); color: var(--pink); padding: 0.15rem 0.8rem; font-weight: 800; }
+footer { background: var(--tomato); color: var(--paper); padding-block: 3rem calc(3rem + env(safe-area-inset-bottom, 0px)); text-align: center; border-top: 3px solid var(--ink); position: relative; overflow: hidden; }
+footer p:first-child { font-family: var(--display); font-size: clamp(2.8rem, 12vw, 5rem); line-height: 1; text-shadow: 4px 4px 0 var(--ink); }
+footer p:last-child { font-weight: 800; margin-top: 0.6rem; }
+</style>
+
+  <section class="how" id="how">
+    <div class="in">
+      <h2>איך מעלים ברכה?</h2>
+      <ol class="steps">
+        <li><b>מגייסים איש ציבור</b>זמר, רב, ספורטאי, איש עסקים, כל מי שהחתן מכיר או שווה לו להכיר.</li>
+        <li><b>מצלמים 15 עד 30 שניות</b>מסך מלא בטלפון, מחזיקים אותו לאורך, שומעים טוב. מתחילים בשם של החתן.</li>
+        <li><b>שולחים לקבוצה</b>הסרטון, השם של מי שמברך ומה התפקיד שלו. אנחנו מעלים אותו לקיר.</li>
+      </ol>
+      <div class="script">
+        <strong>נוסח לדוגמה:</strong>
+        <p id="script-text">היי שימי, כאן ____. שמעתי שאתה מתחתן עם חיה, ואני רוצה לאחל לכם מזל טוב ובנין עדי עד!</p>
+        <button class="btn y" type="button" id="copy">העתק נוסח</button>
+      </div>
+      <div class="who-list" aria-label="למי כדאי לפנות">
+        <span>זמרים</span><span>אנשי עשייה</span><span>אנשי ציבור</span><span>ספורטאים</span><span>רבנים</span><span>יוצרי תוכן</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <p>מזל טוב שימי וחיה!</p>
+    <p>באהבה, חבורת הטשיקאווערס</p>
+  </div>
+</footer>
+
+<style>
+/* ---------- player ---------- */
+.player {
+  position: fixed; inset: 0; z-index: 50; background: rgba(12,15,46,0.94);
+  display: none; flex-direction: column; align-items: center; justify-content: center; gap: 0.9rem;
+  padding: calc(env(safe-area-inset-top, 0px) + 3.6rem) 1rem calc(env(safe-area-inset-bottom, 0px) + 1rem);
+  color: var(--paper);
+}
+.player.open { display: flex; animation: fade 0.25s both; }
+@keyframes fade { from { opacity: 0; } }
+.stage { position: relative; height: min(68vh, 640px); aspect-ratio: 9 / 16; max-width: 100%; border: 4px solid var(--chickpea); box-shadow: 8px 8px 0 var(--tomato); background: #000; }
+.stage video { width: 100%; height: 100%; object-fit: contain; display: block; }
+.p-info { text-align: center; }
+.p-info h3 { font-family: var(--display); font-size: 2.4rem; line-height: 1; color: var(--chickpea); }
+.p-info p { font-weight: 800; color: var(--pink); }
+.p-bar { display: flex; align-items: center; gap: 1rem; }
+.p-bar .btn { font-size: 0.95rem; padding: 0.5rem 1rem; }
+.p-count { font-family: var(--display); font-size: 1.8rem; min-width: 3.5rem; text-align: center; }
+.x {
+  position: absolute; top: calc(env(safe-area-inset-top, 0px) + 0.8rem); left: 0.9rem;
+  width: 48px; height: 48px; border-radius: 50%; border: 3px solid var(--ink); background: var(--chickpea);
+  font-size: 1.6rem; font-weight: 900; cursor: pointer; box-shadow: 3px 3px 0 var(--ink); line-height: 1;
+}
+#confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 60; }
+</style>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="נגן הברכות">
+  <button class="x" type="button" id="p-close" aria-label="סגירה">✕</button>
+  <div class="stage"><video id="p-video" playsinline controls></video></div>
+  <div class="p-info"><h3 id="p-name"></h3><p id="p-role"></p></div>
+  <div class="p-bar">
+    <button class="btn" type="button" id="p-prev">הקודמת</button>
+    <span class="p-count" id="p-count"></span>
+    <button class="btn y" type="button" id="p-next">הבאה</button>
+  </div>
+</div>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<script>
+/* Each greeting: name, role, optional note, video file. Newest last. */
+var BASE = "../";
+var GREETINGS = [
+  { name: "פישי רחצ'פר", role: "זמר בינלאומי", note: "", video: "fishy.mp4" },
+  { name: "מוטי קאפ", role: "סלב ירושלמי ותיק", note: "חברה של יענקל'ה", video: "moti.mp4" },
+  { name: "אברמי גולדברג", role: "בעל המנגן העתיק", note: "בן דוד של מנדי גולדברג. מנגן באימפריית לעלוב בע\"מ", video: "avrami.mp4" },
+  { name: "מרדכי גרינוולד", role: "איש הסושיאל של הרבעס", note: "", video: "mordechai.mp4" },
+  { name: "האדמו\"ר מברדיצוב שליט\"א", role: "גדול הדור רשכבה\"ג", note: "", video: "berdichev.mp4" }
+];
+var OPEN_SLOTS = 3;
+
+{
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+
+  /* stars */
+  var stars = document.getElementById("stars");
+  var colors = ["#ffd23f", "#ff8fc2", "#f4f2ff", "#ff4b2b"];
+  for (var i = 0; i < 22; i++) {
+    var s = el("i");
+    s.style.cssText = "--s:" + (10 + Math.random() * 26) + "px;--c:" + colors[i % 4] + ";--d:" + (-Math.random() * 3) + "s;left:" + (Math.random() * 100) + "%;top:" + (Math.random() * 100) + "%";
+    stars.appendChild(s);
+  }
+
+  /* tickers */
+  var words = ["מזל טוב", "שימי וחיה", "בנין עדי עד", "חבורת הטשיקאווערס", "מתחתנים", "ברכות מכל הלב"];
+  document.querySelectorAll("[data-ticker]").forEach(function (row) {
+    for (var c = 0; c < 6; c++) words.forEach(function (w) { row.appendChild(el("span", null, w + " \u2605")); });
+  });
+
+  /* wall */
+  var grid = document.getElementById("grid");
+  var list = GREETINGS.filter(function (g) { return g.video; });
+  var count = document.getElementById("count");
+  if (list.length) { count.appendChild(el("b", null, list.length)); count.appendChild(document.createTextNode("ברכות כבר כאן")); }
+  else count.textContent = "הראשונות בדרך";
+
+  list.forEach(function (g, idx) {
+    var card = el("article", "card reveal" + (idx === list.length - 1 ? " new" : ""));
+    var media = el("button", "media");
+    media.type = "button";
+    media.setAttribute("aria-label", "צפייה בברכה של " + g.name);
+    var v = el("video");
+    v.muted = true; v.preload = "metadata"; v.setAttribute("playsinline", "");
+    v.src = BASE + g.video + "#t=0.8";
+    media.appendChild(v);
+    var p = el("span", "play"); p.appendChild(el("span", "tri")); media.appendChild(p);
+    media.appendChild(el("span", "num", "#" + (idx + 1)));
+    media.addEventListener("click", function () { openPlayer(idx); });
+    var who = el("div", "who");
+    who.appendChild(el("h3", null, g.name));
+    who.appendChild(el("p", "role", g.role));
+    if (g.note) who.appendChild(el("p", "note", g.note));
+    card.appendChild(media); card.appendChild(who);
+    grid.appendChild(card);
+  });
+  for (var k = 0; k < OPEN_SLOTS; k++) {
+    var a = el("a", "slot reveal"); a.href = "#how";
+    a.appendChild(document.createTextNode("המקום שלך"));
+    a.appendChild(el("span", null, "מי יברך אחרון?"));
+    grid.appendChild(a);
+  }
+
+  /* scroll reveal */
+  var revealObs = "IntersectionObserver" in window ? new IntersectionObserver(function (ents) {
+    ents.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("on"); revealObs.unobserve(e.target); } });
+  }, { threshold: 0.12 }) : null;
+  document.querySelectorAll(".reveal").forEach(function (r, n) {
+    r.style.transitionDelay = (n % 4) * 0.08 + "s";
+    if (revealObs && !reduce) revealObs.observe(r); else r.classList.add("on");
+  });
+
+  /* player */
+  var player = document.getElementById("player"), pv = document.getElementById("p-video");
+  var pName = document.getElementById("p-name"), pRole = document.getElementById("p-role"), pCount = document.getElementById("p-count");
+  var cur = 0, lastFocus = null;
+  function load(i) {
+    cur = (i + list.length) % list.length;
+    var g = list[cur];
+    pv.src = BASE + g.video;
+    pName.textContent = g.name; pRole.textContent = g.role;
+    pCount.textContent = (cur + 1) + "/" + list.length;
+    var pr = pv.play(); if (pr && pr.catch) pr.catch(function () {});
+  }
+  function openPlayer(i) {
+    if (!list.length) return;
+    lastFocus = document.activeElement;
+    player.classList.add("open"); document.body.style.overflow = "hidden";
+    load(i); document.getElementById("p-close").focus();
+  }
+  function closePlayer() {
+    pv.pause(); pv.removeAttribute("src"); pv.load();
+    player.classList.remove("open"); document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus();
+  }
+  pv.addEventListener("ended", function () {
+    if (cur < list.length - 1) load(cur + 1);
+    else { closePlayer(); burst(); }
+  });
+  document.getElementById("p-next").addEventListener("click", function () { load(cur + 1); });
+  document.getElementById("p-prev").addEventListener("click", function () { load(cur - 1); });
+  document.getElementById("p-close").addEventListener("click", closePlayer);
+  document.getElementById("playall").addEventListener("click", function () { openPlayer(0); });
+  player.addEventListener("click", function (e) { if (e.target === player) closePlayer(); });
+  document.addEventListener("keydown", function (e) {
+    if (!player.classList.contains("open")) return;
+    if (e.key === "Escape") closePlayer();
+    else if (e.key === "ArrowLeft") load(cur + 1);
+    else if (e.key === "ArrowRight") load(cur - 1);
+  });
+
+  /* confetti */
+  var cv = document.getElementById("confetti"), cx = cv.getContext("2d"), bits = [], raf = 0;
+  var cc = ["#ffd23f", "#ff4b2b", "#2438ff", "#ff8fc2", "#ffffff"];
+  function size() { cv.width = innerWidth * (devicePixelRatio || 1); cv.height = innerHeight * (devicePixelRatio || 1); }
+  function burst() {
+    if (reduce) return;
+    size();
+    var dpr = devicePixelRatio || 1;
+    for (var n = 0; n < 160; n++) bits.push({
+      x: cv.width * (0.2 + Math.random() * 0.6), y: -20 * dpr - Math.random() * cv.height * 0.4,
+      vx: (Math.random() - 0.5) * 4 * dpr, vy: (2 + Math.random() * 3) * dpr,
+      w: (7 + Math.random() * 7) * dpr, h: (4 + Math.random() * 5) * dpr,
+      a: Math.random() * 6, va: (Math.random() - 0.5) * 0.3, c: cc[n % cc.length]
+    });
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+  function tick() {
+    cx.clearRect(0, 0, cv.width, cv.height);
+    bits = bits.filter(function (b) { return b.y < cv.height + 40; });
+    bits.forEach(function (b) {
+      b.x += b.vx + Math.sin(b.a) * 0.8; b.y += b.vy; b.a += b.va;
+      cx.save(); cx.translate(b.x, b.y); cx.rotate(b.a); cx.fillStyle = b.c;
+      cx.fillRect(-b.w / 2, -b.h / 2, b.w, b.h * Math.abs(Math.cos(b.a)) + 1); cx.restore();
+    });
+    raf = bits.length ? requestAnimationFrame(tick) : 0;
+    if (!raf) cx.clearRect(0, 0, cv.width, cv.height);
+  }
+  addEventListener("resize", size);
+  setTimeout(burst, 700);
+  document.querySelector(".sticker").addEventListener("click", burst);
+
+  /* copy script */
+  var copyBtn = document.getElementById("copy"), scriptEl = document.getElementById("script-text");
+  copyBtn.addEventListener("click", function () {
+    function done() { copyBtn.textContent = "הועתק!"; setTimeout(function () { copyBtn.textContent = "העתק נוסח"; }, 1800); }
+    function fallback() { var r = document.createRange(); r.selectNodeContents(scriptEl); var s = getSelection(); s.removeAllRanges(); s.addRange(r); copyBtn.textContent = "סימנתי, תעתיקו"; }
+    try { navigator.clipboard.writeText(scriptEl.textContent).then(done, fallback); } catch (e) { fallback(); }
+  });
+}
+</script>
+</body>
+</html>
